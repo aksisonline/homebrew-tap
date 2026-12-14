@@ -6,23 +6,23 @@
 class GitswitchBeta < Formula
   desc "Manage multiple git profiles locally (beta channel)"
   homepage "https://github.com/aksisonline/gitswitch"
-  version "0.6.1-beta.1"
+  version "0.6.1-beta.2"
   license "Apache-2.0"
 
   conflicts_with "gitswitch", because: "both install a `gitswitch` binary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aksisonline/gitswitch/releases/download/v0.6.1-beta.1/gitswitch-darwin-amd64"
-      sha256 "86e78dcd6f2969e5b696fdc8b11cf7a1197d1110780443cebf1be4c101f4664b"
+      url "https://github.com/aksisonline/gitswitch/releases/download/v0.6.1-beta.2/gitswitch-darwin-amd64"
+      sha256 "af14736d3e88ef94f09d30e9899f23da87515f60e08d540c7ba5a4e921d22c30"
 
       define_method(:install) do
         bin.install "gitswitch-darwin-amd64" => "gitswitch"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aksisonline/gitswitch/releases/download/v0.6.1-beta.1/gitswitch-darwin-arm64"
-      sha256 "a9d30805130d072eadb0526390b97cbe9526659208acd9253508ec1af750dd71"
+      url "https://github.com/aksisonline/gitswitch/releases/download/v0.6.1-beta.2/gitswitch-darwin-arm64"
+      sha256 "8750ca029e0f5aac587148adb64330bc0e98c1d636891e65396d763c530701eb"
 
       define_method(:install) do
         bin.install "gitswitch-darwin-arm64" => "gitswitch"
@@ -32,16 +32,16 @@ class GitswitchBeta < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aksisonline/gitswitch/releases/download/v0.6.1-beta.1/gitswitch-linux-amd64"
-      sha256 "e8b34a76bda00ecf51ec911b3e22c76dd3415709671e21735237f99ba116c528"
+      url "https://github.com/aksisonline/gitswitch/releases/download/v0.6.1-beta.2/gitswitch-linux-amd64"
+      sha256 "3674f838b07cdf8d75b4c3e935c0d2c5b063146df974224c48b10557b2bf33e8"
 
       define_method(:install) do
         bin.install "gitswitch-linux-amd64" => "gitswitch"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aksisonline/gitswitch/releases/download/v0.6.1-beta.1/gitswitch-linux-arm64"
-      sha256 "56f64b5096e819b1bbfdb93583933674ea7dd94577f88ae12b6e6f08f0cdbba4"
+      url "https://github.com/aksisonline/gitswitch/releases/download/v0.6.1-beta.2/gitswitch-linux-arm64"
+      sha256 "1b50f536fcf997f8c51e3b4faf96f68a094837489dca6c6ef8df8a6d554e4013"
 
       define_method(:install) do
         bin.install "gitswitch-linux-arm64" => "gitswitch"
